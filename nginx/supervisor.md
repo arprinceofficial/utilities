@@ -28,6 +28,12 @@ Create and edit a new `.conf` file for your worker:
 sudo nano /etc/supervisor/conf.d/my-new-worker.conf
 ```
 
+## 4. Supervisor Restart
+
+```bash
+sudo supervisorctl restart all
+```
+
 ### Complete Production Configuration Template
 
 Paste the following template into the editor and update the paths to match your project. This includes log rotation settings (`stdout_logfile_maxbytes` and `stdout_logfile_backups`) to prevent log files from taking up all disk space.
