@@ -78,7 +78,7 @@ stopwaitsecs=3600
 
 ---
 
-## 4. Apply Changes and Start Process
+## 5. Apply Changes and Start Process
 
 Whenever you add or change a file in `conf.d/`, you must explicitly tell Supervisor to look for new configurations and update its process pool.
 
@@ -112,7 +112,7 @@ sudo supervisorctl status
 
 ---
 
-## 5. Daily Operations & Deployment Commands
+## 6. Daily Operations & Deployment Commands
 
 ### Restarting Workers (After Code Deployments)
 
