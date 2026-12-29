@@ -1,3 +1,7 @@
+## Git current Username
+- git config user.name
+- git config --show-origin user.email
+- 
 ## https://www.freecodecamp.org/news/git-cheat-sheet/?ref=dailydev
 
 - git config --global user.email "ashiqurr04@gmail.com"
